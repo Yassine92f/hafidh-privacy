@@ -12,7 +12,7 @@ Hafidh est une application mobile dédiée à la mémorisation de citations cora
 ## Responsable du traitement
 
 - **Nom** : Yassine Fathi
-- **Contact** : yassinesw92@gmail.com
+- **Contact** : yassine.fathi.pro@gmail.com
 
 ## Principe général
 
@@ -63,7 +63,7 @@ Comme aucune donnée personnelle n'est collectée ou stockée sur nos serveurs, 
 - **Accès** : toutes vos données sont visibles dans l'application
 - **Effacement** : désinstaller Hafidh supprime l'intégralité des données
 
-Pour toute question, contactez-nous : **yassinesw92@gmail.com**
+Pour toute question, contactez-nous : **yassine.fathi.pro@gmail.com**
 
 ## Enfants
 

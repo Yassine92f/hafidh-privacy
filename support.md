@@ -11,7 +11,7 @@ Hafidh est une application iOS dédiée aux citations coraniques, aux 99 noms d'
 
 Pour toute question, suggestion ou problème technique :
 
-- **Email** : yassinesw92@gmail.com
+- **Email** : yassine.fathi.pro@gmail.com
 
 Nous répondons généralement sous 48 heures.
 
