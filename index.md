@@ -5,7 +5,7 @@ description: Politique de confidentialité de l'application Hafidh
 
 # Politique de confidentialité — Hafidh
 
-**Dernière mise à jour : 8 décembre 2026**
+**Dernière mise à jour : 10 décembre 2026**
 
 Hafidh est une application mobile dédiée à la mémorisation de citations coraniques, des 99 noms d'Allah et au vocabulaire arabe. Cette politique décrit quelles données l'application utilise, comment elles sont traitées et quels sont vos droits. Elle s'applique aux versions iOS et Android de l'application.
 
@@ -45,6 +45,10 @@ Sur Android, aucune sauvegarde cloud n'est effectuée par Hafidh.
 
 Hafidh utilise les notifications locales (`expo-notifications`) pour vous envoyer des rappels de vocabulaire et de citations. Ces notifications sont **planifiées localement sur votre appareil** ; elles ne transitent par aucun serveur. Vous pouvez les désactiver à tout moment dans les réglages de votre téléphone.
 
+## Position approximative
+
+Si vous choisissez d'être prévenu de vos invocations après le Fajr et le 'Asr, Hafidh demande votre position **approximative** (jamais précise, jamais en arrière-plan). Elle est lue une seule fois, arrondie à une dizaine de kilomètres, et sert uniquement à calculer sur votre appareil l'heure de ces deux prières. Elle est enregistrée sur votre appareil seulement : elle n'est transmise ni à nous, ni à PostHog, ni à aucun tiers. Si vous refusez, l'application utilise la grande ville de votre fuseau horaire, ou les heures que vous choisissez. Vous pouvez retirer cette autorisation à tout moment dans les réglages de votre téléphone.
+
 ## Accès à la galerie photo
 
 Lorsque vous choisissez de **sauvegarder une citation en image**, Hafidh demande l'autorisation d'ajouter l'image à votre galerie photo. C'est la seule donnée que Hafidh écrit en dehors de son propre conteneur. Aucune lecture de votre galerie n'est effectuée.
@@ -70,7 +74,7 @@ Ces statistiques sont rattachées à un **identifiant aléatoire** créé par l'
 Hafidh **ne collecte pas** :
 - Votre nom, email, numéro de téléphone, adresse
 - Votre identifiant Apple ou Google, IDFA, identifiant publicitaire
-- Votre position géographique
+- Votre position géographique (elle ne quitte jamais votre appareil, voir « Position approximative »)
 - Vos contacts, vos photos (lecture), votre micro, votre caméra
 - Aucune donnée de suivi publicitaire ou entre applications (pas de tracking)
 
